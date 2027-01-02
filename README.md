@@ -14,7 +14,7 @@ Maintained fork of [minio/sio](https://github.com/minio/sio). It applies securit
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Pure Go implementation of the Data At Rest Encryption (DARE) specification, providing authenticated encryption for sensitive model weights and agent tokens.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Pure Go implementation of the Data At Rest Encryption (DARE) specification, providing authenticated encryption for sensitive model weights and agent tokens.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
